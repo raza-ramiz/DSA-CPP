@@ -1,6 +1,5 @@
 # DSA-CPP
 
-My Data Structures and Algorithms journey using C++.
 
 This repository contains my solutions to coding problems from LeetCode and Codeforces.
 
@@ -19,5 +18,6 @@ Topics
 - Dynamic Programming
 - Advanced Data Structures
 
-Goal
+Goal-
+
 To strengthen problem-solving skills, algorithmic thinking and programming fundamentals through consistent practice.
